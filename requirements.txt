@@ -1,0 +1,6 @@
+streamlit
+detoxify
+torch
+pandas
+numpy
+scikit-learn
